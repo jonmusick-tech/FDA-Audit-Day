@@ -1,0 +1,12 @@
+{
+  "name": "fda-audit-day",
+  "private": true,
+  "description": "FDA AUDIT DAY browser game quality checks",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.1"
+  }
+}
