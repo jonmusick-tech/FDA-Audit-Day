@@ -1,9 +1,17 @@
 # FDA AUDIT DAY
 
-A satirical 3D desktop browser game about surviving an FDA audit. The inspectors are in the building. Keep your records straight, your coworkers moving, and your clipboard hand steady.
+A free, ad-free browser game about surviving a surprise FDA audit. Grab loose contraband, help panicking coworkers, ride the elevator down three floors, and escape with a Form 483 report card.
 
 Created by Jon Musick.
 
-**Play:** [https://jonmusick-tech.github.io/FDSAuditDay/](https://jonmusick-tech.github.io/FDSAuditDay/)
+**Play:** [https://jonmusick-tech.github.io/FDA-Audit-Day/](https://jonmusick-tech.github.io/FDA-Audit-Day/)
 
-Desktop only. Keyboard and mouse.
+Works on desktop (keyboard and mouse) and phones (touch sticks and on-screen buttons). Progress saves in the browser. No ads, tracking, or sign-in.
+
+## Local checks
+
+```bash
+npm ci
+npx playwright install --with-deps chromium
+npm test
+```
