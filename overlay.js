@@ -211,6 +211,13 @@
     ui.replay.hidden = !(s.state === 'win' || s.state === 'lose');
     ui.skipEnd.hidden = s.state !== 'ending';
 
+    if (a.hudLayout) {
+      var lay = a.hudLayout();
+      var stack = (lay.hudH || 100) + (lay.hudPad || 64) + 12;
+      document.documentElement.style.setProperty('--stick-bottom', stack + 'px');
+      document.documentElement.style.setProperty('--fire-bottom', (stack + 8) + 'px');
+    }
+
     if (s.state === 'win' || s.state === 'lose') {
       lastShare = a.shareLine();
       var prefs = loadPrefs();
